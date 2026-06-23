@@ -1,0 +1,30 @@
+{
+  "brand": "Mr Content",
+  "type": "agencia creativa",
+  "tagline": "Imaginamos, creamos, transformamos.",
+  "color": {
+    "accent": "#9B7FD4",
+    "accentBright": "#B89DEE",
+    "accentDeep": "#6F4FB3",
+    "accentMagenta": "#C77DFF",
+    "night": "#000000",
+    "nightSoft": "#08070C",
+    "nightCard": "#0E0C14",
+    "nightDeep": "#050308",
+    "white": "#FFFFFF"
+  },
+  "gradient": {
+    "brand": "linear-gradient(110deg, #B89DEE 0%, #9B7FD4 50%, #C77DFF 100%)",
+    "text": "linear-gradient(100deg, #FFFFFF 0%, #B89DEE 45%, #C77DFF 100%)"
+  },
+  "typography": {
+    "title":    { "family": "Coolvetica",      "weight": "Bold" },
+    "subtitle": { "family": "Neurial Grotesk",  "weight": "Bold" },
+    "body":     { "family": "Poppins",          "weight": "Medium" }
+  },
+  "contact": {
+    "phone": "479 150 7070",
+    "instagram": "https://www.instagram.com/mister_content_agencia/",
+    "facebook": "https://www.facebook.com/profile.php?id=61590457379278&locale=es_LA"
+  }
+}

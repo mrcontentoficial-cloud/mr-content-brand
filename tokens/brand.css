@@ -1,0 +1,26 @@
+/* Mr Content — Design Tokens
+   Imaginamos, creamos, transformamos. */
+
+:root {
+  /* Color — acentos de marca */
+  --mrc-accent:         #9B7FD4;
+  --mrc-accent-bright:  #B89DEE;
+  --mrc-accent-deep:    #6F4FB3;
+  --mrc-accent-magenta: #C77DFF;
+
+  /* Color — neutros / fondos */
+  --mrc-night:      #000000;
+  --mrc-night-soft: #08070C;
+  --mrc-night-card: #0E0C14;
+  --mrc-night-deep: #050308;
+  --mrc-white:      #FFFFFF;
+
+  /* Degradados */
+  --mrc-gradient:      linear-gradient(110deg, #B89DEE 0%, #9B7FD4 50%, #C77DFF 100%);
+  --mrc-gradient-text: linear-gradient(100deg, #FFFFFF 0%, #B89DEE 45%, #C77DFF 100%);
+
+  /* Tipografía */
+  --mrc-font-title:    "Coolvetica", system-ui, sans-serif;     /* Bold */
+  --mrc-font-subtitle: "Neurial Grotesk", system-ui, sans-serif;/* Bold */
+  --mrc-font-body:     "Poppins", system-ui, sans-serif;        /* Medium 500 */
+}
